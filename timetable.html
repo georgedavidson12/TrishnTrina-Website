@@ -29,7 +29,7 @@
       text-align: center;
     }
 
-   header {
+    header {
       background-color: #ffffff;
       padding: 0.5rem 0 0.1rem 0;
       width: 100%;
@@ -58,18 +58,18 @@
       gap: 1.5rem;
       padding: 0.5rem 1rem;
       background-color: #ffffff;
-      border-bottom: 4px solid #FFEB3B; /* Changed from #b10f1e */
+      border-bottom: 4px solid #FFEB3B;
     }
 
     nav a {
       text-decoration: none;
-      color: #111; /* Changed from #b10f1e */
+      color: #111;
       font-weight: 600;
       font-size: 1rem;
     }
 
     nav a:hover {
-      color: #FFEB3B; /* Changed from #e3222d */
+      color: #FFEB3B;
     }
 
     .carousel {
@@ -80,10 +80,10 @@
 
     .slide {
       position: absolute;
-      top: 0; left: 0;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
-      /* background-size removed, now set inline */
       background-color: white;
       background-position: center;
       background-repeat: no-repeat;
@@ -94,7 +94,8 @@
     .slide::before {
       content: '';
       position: absolute;
-      top: 0; left: 0;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
       background: transparent;
@@ -125,8 +126,8 @@
     .slide-button {
       display: inline-block;
       margin-top: 1rem;
-      background: #FFEB3B; /* Changed from #b10f1e */
-      color: #111; /* Changed to dark text for better contrast on yellow */
+      background: #FFEB3B;
+      color: #111;
       padding: 0.5rem 1rem;
       text-decoration: none;
       font-weight: bold;
@@ -140,7 +141,7 @@
     }
 
     .section h2 {
-      color: #FFEB3B; /* Changed from #b10f1e */
+      color: #FFEB3B;
       font-size: 2rem;
       margin-bottom: 1rem;
     }
@@ -155,8 +156,8 @@
     .cta-button {
       display: inline-block;
       margin-top: 1rem;
-      background: #FFEB3B; /* Changed from #b10f1e */
-      color: #111; /* Changed to dark for better contrast */
+      background: #FFEB3B;
+      color: #111;
       padding: 0.75rem 1.5rem;
       text-decoration: none;
       font-weight: 600;
@@ -177,15 +178,16 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 2rem; /* Increase gap between columns */
+      gap: 2rem;
     }
 
     @media (max-width: 700px) {
       footer > div {
         flex-direction: column;
         align-items: stretch;
-        gap: 2rem; /* More vertical space on mobile */
+        gap: 2rem;
       }
+
       footer > div > div {
         padding: 0 !important;
         text-align: left !important;
@@ -254,41 +256,39 @@
       right: 20px;
     }
 
-    /* Update these style rules */
     section[style*="background-color: #ffffff; color: #b10f1e"] {
-  background-color: #ffffff;
-  color: #FFEB3B !important;
-}
+      background-color: #ffffff;
+      color: #FFEB3B !important;
+    }
 
-/* Update all h4 headers in timetable */
-h4[style*="color: #b10f1e"] {
-  color: #FFEB3B !important;
-}
+    h4[style*="color: #b10f1e"] {
+      color: #FFEB3B !important;
+    }
 
-/* Footer social links hover color */
-footer a:hover {
-  color: #FFEB3B !important; /* Changed from #b10f1e */
-}
-</style>
+    footer a:hover {
+      color: #FFEB3B !important;
+    }
+  </style>
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-40XVRC4JZD"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);} 
+    function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-40XVRC4JZD');
   </script>
 </head>
+
 <body>
 
   <header>
-  <div class="banner-logo">
-    <a href="index.html">
-      <img src="Images/banner1.png" alt="Trish N Trina Logo">
-    </a>
-  </div>
-</header>
-
+    <div class="banner-logo">
+      <a href="index.html">
+        <img src="Images/banner1.png" alt="Trish N Trina Logo">
+      </a>
+    </div>
+  </header>
 
   <nav>
     <a href="about.html">About Us</a>
@@ -305,384 +305,75 @@ footer a:hover {
   </section>
 
   <section class="section">
+    <p>
+      Please check our Facebook page for the current timetable.
+    </p>
 
-    <details>
-      <summary style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">Monday</summary>
-
-      <div style="max-width: 800px; margin: 0 auto 2rem auto; text-align: left;">
-<h3 style="text-align: center;">Washington Arts Centre</h3>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Adult</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr>
-    <td style="padding: 0.5rem;">Tap</td>
-    <td style="padding: 0.5rem; text-align: right;">12:30-13:30</td>
-  </tr>
-</table>
-
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Reception</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr>
-    <td style="padding: 0.5rem;">Tap, Ballet &amp; Jazz Fusion</td>
-    <td style="padding: 0.5rem; text-align: right;">15:45–16:30</td>
-  </tr>
-</table>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Year 1</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr>
-    <td style="padding: 0.5rem;">Tap, Ballet &amp; Jazz Fusion</td>
-    <td style="padding: 0.5rem; text-align: right;">16:30–17:30</td>
-  </tr>
-</table>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Year 2</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">16:30–17:00</td></tr>
-  <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">17:00–17:30</td></tr>
-  <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">17:30–18:00</td></tr>
-</table>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Years 3–4</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">17:00–17:30</td></tr>
-  <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">17:30–18:00</td></tr>
-  <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">18:00–18:30</td></tr>
-</table>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Years 5–6</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">17:30–18:00</td></tr>
-  <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">18:00–18:30</td></tr>
-  <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">18:30–19:00</td></tr>
-</table>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Year 11+</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr><td style="padding: 0.5rem;">Ballet (Grade 3)</td><td style="padding: 0.5rem; text-align: right;">18:00–18:30</td></tr>
-  <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">18:30–19:00</td></tr>
-  <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">19:00–19:30</td></tr>
-  <tr><td style="padding: 0.5rem;">Pre-Pointe / Pointe</td><td style="padding: 0.5rem; text-align: right;">19:30–20:00</td></tr>
-  <tr><td style="padding: 0.5rem;">Ballet (Grade 4)</td><td style="padding: 0.5rem; text-align: right;">20:00–20:30</td></tr>
-</table>
-
-<hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-<h4 style="color: #b10f1e;">Older Girls (18+)</h4>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-  <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">19:00–19:30</td></tr>
-  <tr><td style="padding: 0.5rem;">Tap/Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">19:30–20:30</td></tr>
-</table>
-
-<!-- Removed Pre-Pointe / Pointe and Ballet (Grade 4) standalone sections as they are now included above -->
-      </div>
-    </details>
-
-    <details>
-      <summary style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">Tuesday</summary>
-      <div style="display: flex; justify-content: space-between; flex-wrap: nowrap; max-width: 1000px; margin: 0 auto 2rem auto; text-align: left; gap: 4%;">
-        
-        <!-- Washington Arts Centre -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Washington Arts Centre</h3>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Reception</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap, Ballet &amp; Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">15:45–16:30</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Years 2–5</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">16:00–16:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">16:30–17:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">17:00–17:30</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Years 6–8</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">17:00–17:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">17:30–18:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">18:00–18:30</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 12+</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">18:00–18:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">18:30–19:00</td></tr>
-          </table>
-        </div>
-
-        <!-- Biddick Primary School -->
-        <div style="flex: 1 1 48%;">
-          <h3 style="text-align: center;">Biddick Primary School</h3>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">For All</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr>
-              <td style="padding: 0.5rem; width: 60%;">Freestyle</td>
-              <td style="padding: 0.5rem; width: 40%; text-align: right;">17:00–18:00</td>
-            </tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Competitors</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr>
-              <td style="padding: 0.5rem; width: 60%;">Freestyle</td>
-              <td style="padding: 0.5rem; width: 40%; text-align: right;">17:00–19:00</td>
-            </tr>
-          </table>
-        </div>
-      </div>
-    </details>
-
-    <details>
-      <summary style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">Wednesday</summary>
-      <div style="display: flex; justify-content: space-between; flex-wrap: nowrap; max-width: 1000px; margin: 0 auto 2rem auto; text-align: left; gap: 4%;">
-        <!-- Washington Arts Centre -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Washington Arts Centre</h3>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Age 5-8</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Street</td><td style="padding: 0.5rem; text-align: right;">16:00–16:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Musical Theatre</td><td style="padding: 0.5rem; text-align: right;">16:30–17:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Boys</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Street</td><td style="padding: 0.5rem; text-align: right;">17:00–17:30</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Age 9+</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Musical Theatre</td><td style="padding: 0.5rem; text-align: right;">17:30–18:15</td></tr>
-            <tr><td style="padding: 0.5rem;">Contemporary/Lyrical</td><td style="padding: 0.5rem; text-align: right;">18:15-19:00</td></tr>
-          </table>
-        </div>
-
-        <!-- Hetton Community Hall -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Hetton Community Hall</h3>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 1-5</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap, Ballet & Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">16:00-17:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 6+</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">16:30-17:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">17:00-17:30</td></tr>
-          </table>
-        </div>
-      </div>
-    </details>
-
-    <details>
-      <summary style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">Thursday</summary>
-      <div style="display: flex; justify-content: space-between; flex-wrap: nowrap; max-width: 1000px; margin: 0 auto 2rem auto; text-align: left; gap: 4%;">
-        <!-- Pre-School (Dinkies) -->
-        <div class="half-width" style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Washington Arts Centre</h3>
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Pre-School</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Dinkies</td><td style="padding: 0.5rem; text-align: right;">09:30–10:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Tiny Tutus</td><td style="padding: 0.5rem; text-align: right;">10:00-10.30</td></tr>
-          </table>
-        </div>
-        <!-- Adults (Tap) -->
-        <div class="half-width" style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Low Barn – Washington Arts Centre</h3>
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Adult</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">18:00–19:30</td></tr>
-          </table>
-        </div>
-      </div>
-    </details>
-
-    <details>
-      <summary style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">Friday</summary>
-      <div style="display: flex; justify-content: space-between; flex-wrap: nowrap; max-width: 1000px; margin: 0 auto 2rem auto; text-align: left; gap: 4%;">
-        <!-- Washington Arts Centre -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Washington Arts Centre</h3>
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Pre-School</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tiny Tutus</td><td style="padding: 0.5rem; text-align: right;">09:30–10:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Dinkies</td><td style="padding: 0.5rem; text-align: right;">10:00-10:30</td></tr>
-          </table>
-        </div>
-        <!-- Hetton Community Hall -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Hetton Community Hall</h3>
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Pre-School</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Dinkies</td><td style="padding: 0.5rem; text-align: right;">15:45–16:15</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Reception & Year 1</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap, Ballet & Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">16:15-17:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 2-5</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Ballet (Year 2 & 3)</td><td style="padding: 0.5rem; text-align: right;">16:00–16:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">16:30-17:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">17:00–17:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Ballet (Year 4 & 5)</td><td style="padding: 0.5rem; text-align: right;">17:30–18:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 6+</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">16:00-16:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Ballet (Year 6 & 7)</td><td style="padding: 0.5rem; text-align: right;">16:30-17:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Ballet (Year 8+)</td><td style="padding: 0.5rem; text-align: right;">17:00-17:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">17:30-18:00</td></tr>
-          </table>
-        </div>
-      </div>
-    </details>
-    <!-- Saturday Timetable Section START -->
-     <details>
-      <summary style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">Saturday</summary>
-      <div style="display: flex; justify-content: space-between; flex-wrap: nowrap; max-width: 1000px; margin: 0 auto 2rem auto; text-align: left; gap: 4%;">
-        
-        <!-- Washington Arts Centre -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Washington Arts Centre</h3>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Pre-School</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Dinkies</td><td style="padding: 0.5rem; text-align: right;">9:15-9:45</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Reception</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap, Ballet &amp; Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">09:45–10:30</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 1-2</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Tap & Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">10:30-11:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">11:00-11:30</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 3-5</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">10:30-11:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">11:00-11:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">11:30-12:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 6-8</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Ballet</td><td style="padding: 0.5rem; text-align: right;">11:30-12:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap</td><td style="padding: 0.5rem; text-align: right;">12:00-12:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Jazz Fusion</td><td style="padding: 0.5rem; text-align: right;">12:30-13:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Year 10+</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Ballet (Grade 4)</td><td style="padding: 0.5rem; text-align: right;">10:00-10:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Pre-Pointe/Pointe</td><td style="padding: 0.5rem; text-align: right;">10:30-11:00</td></tr>
-            <tr><td style="padding: 0.5rem;">Commercial/Lyrical</td><td style="padding: 0.5rem; text-align: right;">11:00-11:30</td></tr>
-            <tr><td style="padding: 0.5rem;">Tap (Grade 5)</td><td style="padding: 0.5rem; text-align: right;">11:30-12:00</td></tr>
-          </table>
-        </div>
-
-        <!-- Ouston Community Centre -->
-        <div style="flex: 1 1 48%; min-width: 0;">
-          <h3 style="text-align: center;">Houghton Sports & Wellness Centre</h3>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">For All</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Freestyle</td><td style="padding: 0.5rem; text-align: right;">10:00–11:00</td></tr>
-          </table>
-
-          <hr style="margin: 2rem auto 1rem auto; border: none; border-top: 2px solid #ccc; width: 60%;">
-          <h4 style="color: #b10f1e;">Competitors</h4>
-          <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem;">
-            <tr><td style="padding: 0.5rem;">Freestyle</td><td style="padding: 0.5rem; text-align: right;">10:00–12:00</td></tr>
-          </table>
-
-        </div>
-      </div>
-    </details>
-    <!-- Saturday Timetable Section END -->
+    <a
+      href="https://www.facebook.com/trishntrina"
+      class="cta-button"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View Our Facebook Page
+    </a>
   </section>
 
-  <!-- About Our Timetable -->
   <section class="section" id="timetable-notes">
     <h2>About Our Timetable</h2>
     <p>
       Our timetable is updated regularly, and classes may change during the year.
-      Please keep checking this page for the latest times and venues.
+      Please check our Facebook page for the latest times and venues.
       Classes are organised by <strong>school years</strong> or by <strong>ages</strong>, as indicated.
     </p>
   </section>
 
   <footer style="background: #111; color: #fff; padding: 2rem; font-size: 0.9rem;">
     <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2rem;">
+
       <div style="flex: 1; min-width: 250px; margin-bottom: 1rem;">
         <p style="text-align: left;">
           <img src="Images/phone.png" alt="Phone" style="vertical-align: middle; height: 24px; margin-right: 8px;">
-          <a href="tel:07761633157" style="color: #fff; text-decoration: none;">07761 633157</a>
+          <a href="tel:07761633157" style="color: #fff; text-decoration: none;">
+            07761 633157
+          </a>
         </p>
+
         <p style="text-align: left;">
           <img src="Images/email.png" alt="Email" style="vertical-align: middle; height: 24px; margin-right: 8px;">
-          <a href="mailto:trishdanceacademy@gmail.com" style="color: #fff; text-decoration: none;">trishdanceacademy@gmail.com</a>
+          <a href="mailto:trishdanceacademy@gmail.com" style="color: #fff; text-decoration: none;">
+            trishdanceacademy@gmail.com
+          </a>
         </p>
+
         <div style="margin-top: 1rem; text-align: left;">
           <p style="margin: 0.5rem 0; font-size: 0.85rem;">
-            <a href="https://www.facebook.com/trishntrina" style="color: #fff; text-decoration: none; display: inline-flex; align-items: center; margin-right: 16px;">
+
+            <a
+              href="https://www.facebook.com/trishntrina"
+              style="color: #fff; text-decoration: none; display: inline-flex; align-items: center; margin-right: 16px;"
+            >
               <img src="Images/facebook.png" alt="Facebook" style="height: 24px; margin-right: 6px;">
               Facebook
             </a>
-            <a href="https://www.instagram.com/tntperformersacademy/" style="color: #fff; text-decoration: none; display: inline-flex; align-items: center;">
+
+            <a
+              href="https://www.instagram.com/tntperformersacademy/"
+              style="color: #fff; text-decoration: none; display: inline-flex; align-items: center;"
+            >
               <img src="Images/instagram.png" alt="Instagram" style="height: 24px; margin-right: 6px;">
               Instagram
             </a>
+
           </p>
         </div>
       </div>
+
       <div style="flex: 1; min-width: 250px; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; margin-bottom: 1rem;">
         <p>&copy; 2025 Trish N Trina Performers Academy</p>
         <p>Website designed by George Davidson</p>
       </div>
+
     </div>
   </footer>
 
