@@ -24,32 +24,6 @@
 }
 
 
-/* ---------- Term dates table ---------- */
-
-.term-dates {
-  width: 100%;
-  max-width: 800px;
-  margin: 1rem auto;
-  border-collapse: collapse;
-}
-
-.term-dates th,
-.term-dates td {
-  padding: 0.5rem;
-}
-
-.term-dates th {
-  text-align: left;
-  border-bottom: 2px solid #ccc;
-}
-
-/* The dates column */
-.term-dates th:last-child,
-.term-dates td:last-child {
-  text-align: right;
-}
-
-
 /* ---------- Phones ---------- */
 
 @media (max-width: 480px) {
