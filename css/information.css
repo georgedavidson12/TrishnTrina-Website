@@ -1,0 +1,33 @@
+/* Information page only */
+
+.section p {
+  max-width: 1200px;
+  padding: 0 0.5rem;
+}
+
+.cta-button {
+  line-height: 1.2;
+}
+
+.cta-button:hover {
+  background-color: #e6c200;
+  color: #fff;
+}
+
+.cta-button:focus {
+  outline: 2px solid var(--black);
+  outline-offset: 2px;
+}
+
+.uniform-link {
+  margin: 1.5rem 0;
+}
+
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 480px) {
+  .cta-button {
+    width: 100%;
+  }
+}

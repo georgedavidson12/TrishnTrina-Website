@@ -1,0 +1,132 @@
+/* Home page only: the picture carousel */
+
+.carousel {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* The slides sit on top of each other; only the active one is visible */
+.slide {
+  position: absolute;
+  inset: 0;
+  background-color: #fff;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Dark box holding the slide's heading and button */
+.overlay {
+  position: absolute;
+  bottom: 20%;
+  left: 10%;
+  max-width: 95%;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border-radius: 10px;
+}
+
+.slide-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--yellow);
+  color: var(--black);
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Previous and next arrows, shown when the mouse is over the carousel */
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  padding: 1rem 1.5rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 2rem;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.carousel:hover .carousel-arrow {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.carousel-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-arrow.left {
+  left: 20px;
+}
+
+.carousel-arrow.right {
+  right: 20px;
+}
+
+/* Dots in the bottom left corner */
+.carousel-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 2;
+  display: flex;
+  gap: 10px;
+}
+
+.carousel-dot {
+  width: 15px;
+  height: 15px;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-dot:hover,
+.carousel-dot.active {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Phones: fill the carousel with the picture and centre the box */
+@media (max-width: 700px) {
+  .slide {
+    background-size: cover;
+  }
+
+  .overlay {
+    bottom: 12%;
+    left: 1rem;
+    right: 1rem;
+    max-width: none;
+    padding: 0.5rem 1rem;
+  }
+
+  .overlay h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.25;
+  }
+
+  .slide-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+}

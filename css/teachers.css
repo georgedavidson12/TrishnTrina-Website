@@ -1,0 +1,51 @@
+/* Teachers page only */
+
+.section {
+  margin: 0.5rem 0 1rem;
+  padding: 1rem;
+  border-top-width: 5px;
+}
+
+/* One teacher: photo on one side, writing on the other */
+.teacher {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Add this class as well to put the photo on the right */
+.teacher.photo-right {
+  flex-direction: row-reverse;
+}
+
+.teacher-photo {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  margin-top: 2rem;
+  border-radius: 10px;
+}
+
+.teacher-bio {
+  flex: 2;
+  min-width: 250px;
+  max-width: 800px;
+  text-align: left;
+}
+
+.teacher-bio h2 {
+  text-transform: uppercase;
+}
+
+.teacher-bio p {
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+
+.teacher-bio p + p {
+  margin-top: 1.6em;
+}
