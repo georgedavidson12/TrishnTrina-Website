@@ -16,11 +16,6 @@
   box-sizing: border-box;
 }
 
-/* Anything marked "hidden" in the HTML stays hidden */
-[hidden] {
-  display: none !important;
-}
-
 body {
   margin: 0;
   font-family: 'Montserrat', sans-serif;
