@@ -1,0 +1,173 @@
+/* Contact page only */
+
+.section a {
+  color: var(--text);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+
+/* ---------- Phone and email ---------- */
+
+#contact-us {
+  padding-bottom: 3.5rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4rem;
+  margin-top: 2rem;
+}
+
+/* The gap below the phone number */
+.contact-details div:first-child {
+  margin-bottom: 1.5rem;
+}
+
+.contact-details .label {
+  color: var(--yellow);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+
+/* ---------- Venues ---------- */
+
+/* A row of two addresses */
+.venues {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 2rem 0;
+}
+
+.venues h2 {
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.venues h3 {
+  color: var(--yellow);
+}
+
+.venue {
+  width: calc(50% - 2rem);
+}
+
+/* The second row continues straight on, with no grey gap */
+.venues-continued {
+  border-top: none;
+}
+
+/* A row of two maps */
+.maps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0 0.5rem;
+  background-color: #fff;
+}
+
+.venues-continued + .maps {
+  padding-bottom: 1.5rem;
+}
+
+.map {
+  flex: 1;
+  min-width: 300px;
+  height: 360px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Small address card in the corner of each map */
+.map-info {
+  max-width: 220px;
+  padding: 0.4rem 0.6rem;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: var(--text);
+  font-size: 0.85rem;
+  line-height: 1.2;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-info h4 {
+  margin: 0 0 0.15rem;
+  color: var(--black);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.map-info .directions {
+  display: inline-block;
+  margin-top: 0.25rem;
+  color: #b10f1e;
+  font-weight: 600;
+}
+
+.map-info .directions:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- Social media ---------- */
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+}
+
+.social-links img {
+  height: 28px;
+  margin-right: 8px;
+}
+
+.social-links .small-icon {
+  width: 24px;
+  height: 24px;
+}
+
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 700px) {
+  .section h2 {
+    font-size: 1.6rem;
+  }
+
+  .section p {
+    padding: 0 1rem;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .contact-details {
+    gap: 2rem;
+  }
+
+  .maps {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .map {
+    flex: none;
+    height: 300px;
+  }
+
+  .social-links {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}

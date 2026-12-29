@@ -1,0 +1,151 @@
+/* Information page only */
+
+.section p {
+  max-width: 1200px;
+  padding: 0 0.5rem;
+}
+
+.cta-button {
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.2;
+  border: none;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background-color: #e6c200;
+  color: #fff;
+}
+
+.cta-button:focus {
+  outline: 2px solid var(--black);
+  outline-offset: 2px;
+}
+
+.uniform-link {
+  margin: 1.5rem 0;
+}
+
+
+/* ---------- Term dates table ---------- */
+
+.term-dates {
+  width: 100%;
+  max-width: 800px;
+  margin: 1rem auto;
+  border-collapse: collapse;
+}
+
+.term-dates th,
+.term-dates td {
+  padding: 0.5rem;
+}
+
+.term-dates th {
+  text-align: left;
+  border-bottom: 2px solid #ccc;
+}
+
+/* The dates column */
+.term-dates th:last-child,
+.term-dates td:last-child {
+  text-align: right;
+}
+
+
+/* ---------- Downloads: password form ---------- */
+
+.password-form {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: center;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.password-form label {
+  width: 100%;
+}
+
+.password-form input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.password-form input.has-error {
+  border-color: #b00020;
+  box-shadow: 0 0 0 3px rgba(176, 0, 32, 0.15);
+}
+
+.section .password-error {
+  width: 100%;
+  margin: 0.25rem 0 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #fdecef;
+  color: #b00020;
+  font-size: 0.95rem;
+  line-height: normal;
+  border: 1px solid #f5c2c7;
+  border-radius: 8px;
+}
+
+
+/* ---------- Downloads: file list ---------- */
+
+.downloads-list {
+  max-width: 800px;
+  margin: 1rem auto 0;
+}
+
+/* The day of the week, which opens and closes its list of files */
+.downloads-list summary {
+  margin-top: 0.75rem;
+  padding: 0.4rem 0;
+  color: var(--black);
+  font-size: 1.35rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.downloads-list ul {
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.downloads-list li {
+  margin: 0.5rem 0;
+}
+
+.file-type {
+  margin-left: 0.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 480px) {
+  #downloads {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .cta-button {
+    width: 100%;
+  }
+
+  .password-form input {
+    padding: 0.55rem 0.6rem;
+    font-size: 16px; /* any smaller and iPhones zoom in when you tap the box */
+  }
+
+  .downloads-list li {
+    overflow-wrap: anywhere;
+  }
+}
